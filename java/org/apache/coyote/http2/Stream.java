@@ -848,12 +848,6 @@ class Stream extends AbstractStream implements HeaderEmitter {
      * Stream instances are retained for a period after the Stream closes.
      */
     final void recycle() {
-        coyoteRequest = null;
-        cookieHeader = null;
-        coyoteResponse = null;
-        inputBuffer = null;
-        streamOutputBuffer = null;
-        http2OutputBuffer = null;
     }
 
 
